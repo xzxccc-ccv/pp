@@ -1,0 +1,17 @@
+C:\Users\egorp\source\repos\LogAnalyzer1\LogAnalyzer1\bin\Debug\net10.0-windows\LogAnalyzer1.exe
+C:\Users\egorp\source\repos\LogAnalyzer1\LogAnalyzer1\bin\Debug\net10.0-windows\LogAnalyzer1.deps.json
+C:\Users\egorp\source\repos\LogAnalyzer1\LogAnalyzer1\bin\Debug\net10.0-windows\LogAnalyzer1.runtimeconfig.json
+C:\Users\egorp\source\repos\LogAnalyzer1\LogAnalyzer1\bin\Debug\net10.0-windows\LogAnalyzer1.dll
+C:\Users\egorp\source\repos\LogAnalyzer1\LogAnalyzer1\bin\Debug\net10.0-windows\LogAnalyzer1.pdb
+C:\Users\egorp\source\repos\LogAnalyzer1\LogAnalyzer1\obj\Debug\net10.0-windows\LogAnalyzer.Models.LogEntry.resources
+C:\Users\egorp\source\repos\LogAnalyzer1\LogAnalyzer1\obj\Debug\net10.0-windows\LogAnalyzer.MainForm.resources
+C:\Users\egorp\source\repos\LogAnalyzer1\LogAnalyzer1\obj\Debug\net10.0-windows\LogAnalyzer1.csproj.GenerateResource.cache
+C:\Users\egorp\source\repos\LogAnalyzer1\LogAnalyzer1\obj\Debug\net10.0-windows\LogAnalyzer1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\egorp\source\repos\LogAnalyzer1\LogAnalyzer1\obj\Debug\net10.0-windows\LogAnalyzer1.AssemblyInfoInputs.cache
+C:\Users\egorp\source\repos\LogAnalyzer1\LogAnalyzer1\obj\Debug\net10.0-windows\LogAnalyzer1.AssemblyInfo.cs
+C:\Users\egorp\source\repos\LogAnalyzer1\LogAnalyzer1\obj\Debug\net10.0-windows\LogAnalyzer1.csproj.CoreCompileInputs.cache
+C:\Users\egorp\source\repos\LogAnalyzer1\LogAnalyzer1\obj\Debug\net10.0-windows\LogAnalyzer1.dll
+C:\Users\egorp\source\repos\LogAnalyzer1\LogAnalyzer1\obj\Debug\net10.0-windows\refint\LogAnalyzer1.dll
+C:\Users\egorp\source\repos\LogAnalyzer1\LogAnalyzer1\obj\Debug\net10.0-windows\LogAnalyzer1.pdb
+C:\Users\egorp\source\repos\LogAnalyzer1\LogAnalyzer1\obj\Debug\net10.0-windows\LogAnalyzer1.genruntimeconfig.cache
+C:\Users\egorp\source\repos\LogAnalyzer1\LogAnalyzer1\obj\Debug\net10.0-windows\ref\LogAnalyzer1.dll
